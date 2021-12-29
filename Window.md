@@ -1,4 +1,4 @@
-## Windowproperties (Window)
+## Window properties (Window)
 |  Name   |                         Description                          |
 | :-----: | :----------------------------------------------------------: |
 |  x  | The position of the window on the X Plane |
